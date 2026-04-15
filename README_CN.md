@@ -55,6 +55,7 @@
 * [LINQKit](https://github.com/scottksmith95/LINQKit)
 * [FreeSql](https://github.com/2881099/FreeSql)
 * [AutoMapper](https://github.com/AutoMapper/AutoMapper)
+* [ForgeMap](https://github.com/superyyrrzz/ForgeMap)
 
 ### IOC
 > 比较流行的控制反转（IOC），最常见的依赖注入（DI）
