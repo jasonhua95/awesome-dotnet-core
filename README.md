@@ -635,6 +635,7 @@
 * [MiniProfiler](https://github.com/MiniProfiler/dotnet) - 一个简单但有效的ASP.NET网站迷你探查器。
 
 ### sql生成器
+* [DynamicWhere.ex](https://github.com/Sajadh92/DynamicWhere.ex) - 基于 JSON 的 Entity Framework Core 动态查询构建器。从 JSON 主体支持过滤、排序、分页、投影、分组、聚合，以及 UNION/INTERSECT/EXCEPT 集合运算。支持 .NET 6/7/8/9。[文档](https://doc.dynamicwhere.com)
 * [SqlKata](https://github.com/sqlkata/querybuilder) - 优雅的Sql查询生成器，支持复杂查询，连接，子查询，嵌套条件，供应商引擎目标等等
 
 ### 消息队列
