@@ -744,6 +744,7 @@
 ### 测试
 * [Atata](https://github.com/atata-framework/atata) - 基于Selenium WebDriver的Web UI测试自动化全功能框架。
 * [Bogus](https://github.com/bchavez/Bogus) - 简单而健全的C#假数据生成器。基于并从着名的faker.js移植。
+* [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - 校验和有效的金融与身份测试数据生成器 (IBAN MOD-97、Luhn 卡号、TCKN、ISIN)，以及真实注册的 BIC/SWIFT 代码。无原生 .NET SDK，可通过 REST API 使用。
 * [CoreBDD](https://github.com/stevenknox/CoreBDD) -  xUnit.net的BDD框架
 * [FakeItEasy](https://github.com/FakeItEasy/FakeItEasy) -  .NET的简易模拟库。
 * [FluentAssertions](https://github.com/fluentassertions/fluentassertions) - 一组.NET扩展方法，允许您更自然地指定TDD或BDD样式测试的预期结果。
